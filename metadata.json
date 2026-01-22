@@ -1,0 +1,8 @@
+{
+  "name": " Premium Followers",
+  "description": "High-quality social media growth panel for elite followers and engagement.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
